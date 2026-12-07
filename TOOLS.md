@@ -1,0 +1,81 @@
+# Files by tool
+
+## k-wave-python
+- `01-ultrasound-kwave-and-eeg-mne/02_focus_through_skull.py`
+- `01-ultrasound-kwave-and-eeg-mne/04_sweep_focus.py`
+- `01-ultrasound-kwave-and-eeg-mne/07_ernie_skull_focus.py`
+- `01-ultrasound-kwave-and-eeg-mne/11_ernie_3d_focus.py`
+- `01-ultrasound-kwave-and-eeg-mne/12_skull_echo_mapping.py`
+- `01-ultrasound-kwave-and-eeg-mne/15_learned_echo_dataset.py`
+- `01-ultrasound-kwave-and-eeg-mne/kwave_fast.py`
+- `01-ultrasound-kwave-and-eeg-mne/validation/V1_analytical_focus.py`
+- `02-skull-echo-mapping-machine-learning/common.py`
+- `02-skull-echo-mapping-machine-learning/d14_dataset.py`
+- `02-skull-echo-mapping-machine-learning/gpu_synth/final.py`
+- `02-skull-echo-mapping-machine-learning/gpu_synth/train.py`
+- `02-skull-echo-mapping-machine-learning/skull_echo.py`
+- `02-skull-echo-mapping-machine-learning/threed/run3d.py`
+- `03-skull-echo-mapping-physics-models/fwi/kwave_eval.py`
+- `03-skull-echo-mapping-physics-models/fwi/valtr.py`
+- `04-tumor-therapy-histotripsy/a02_skull3d/A02_full_helmet_3d.py`
+- `04-tumor-therapy-histotripsy/ablate/A02_full_helmet_3d.py`
+- `04-tumor-therapy-histotripsy/ablate/A03_reachable_zone.py`
+- `04-tumor-therapy-histotripsy/ablate/A04_nonlinear_pulse.py`
+- `04-tumor-therapy-histotripsy/ablate/A05_bubble_mapping.py`
+- `04-tumor-therapy-histotripsy/ablate/ablate_common.py`
+- `04-tumor-therapy-histotripsy/ablate/test_ablate.py`
+- `04-tumor-therapy-histotripsy/bbb_drug/B2_safe_window.py`
+- `04-tumor-therapy-histotripsy/monitor_safety/A05_bubble_mapping.py`
+- `04-tumor-therapy-histotripsy/monitor_safety/M1_pam_bubble_map.py`
+- `04-tumor-therapy-histotripsy/monitor_safety/ablate_common.py`
+- `04-tumor-therapy-histotripsy/reach_cost/R3_kwave2d_check.py`
+- `04-tumor-therapy-histotripsy/thermal3d/scripts/figs.py`
+- `04-tumor-therapy-histotripsy/thermal3d/scripts/kw_source.py`
+- `05-fusi-and-neuromodulation/F1-fusi-resolution/code/run_helmet.py`
+- `05-fusi-and-neuromodulation/F1-fusi-resolution/code/run_sim.py`
+- `05-fusi-and-neuromodulation/N1-lifu-targets/n1_figures.py`
+- `05-fusi-and-neuromodulation/N1-lifu-targets/n1_kwave2d.py`
+- `05-fusi-and-neuromodulation/N1-lifu-targets/n1_kwave2d_maperr.py`
+- `05-fusi-and-neuromodulation/N1-lifu-targets/val_day9.py`
+
+## MNE-Python
+- `01-ultrasound-kwave-and-eeg-mne/01_eeg_dipole.py`
+- `01-ultrasound-kwave-and-eeg-mne/03_sweep_dipole.py`
+- `01-ultrasound-kwave-and-eeg-mne/08_acoustoelectric_signal.py`
+- `01-ultrasound-kwave-and-eeg-mne/10_time_reduction.py`
+- `06-retunify-statistics/simulation/simulate_eeg.py`
+- `07-cadquery-helmet/sonic_eeg_device.py`
+- `07-cadquery-helmet/sonic_eeg_v4.py`
+
+## PyTorch
+- `02-skull-echo-mapping-machine-learning/gpu_synth/bench.py`
+- `02-skull-echo-mapping-machine-learning/gpu_synth/bench2.py`
+- `02-skull-echo-mapping-machine-learning/gpu_synth/bench3.py`
+- `02-skull-echo-mapping-machine-learning/gpu_synth/final.py`
+- `02-skull-echo-mapping-machine-learning/gpu_synth/gen.py`
+- `02-skull-echo-mapping-machine-learning/gpu_synth/phases.py`
+- `02-skull-echo-mapping-machine-learning/gpu_synth/train.py`
+- `02-skull-echo-mapping-machine-learning/phase_net/gpu_gen.py`
+- `02-skull-echo-mapping-machine-learning/phase_net/model.py`
+- `02-skull-echo-mapping-machine-learning/phase_net/train.py`
+- `02-skull-echo-mapping-machine-learning/phase_net/val_gpu.py`
+- `02-skull-echo-mapping-machine-learning/thick_net/model.py`
+- `02-skull-echo-mapping-machine-learning/thick_net/train.py`
+- `03-skull-echo-mapping-physics-models/classic/migrate.py`
+
+## scikit-learn
+- `01-ultrasound-kwave-and-eeg-mne/16_train_echo_model.py`
+- `02-skull-echo-mapping-machine-learning/d14_train.py`
+- `04-tumor-therapy-histotripsy/monitor_safety/M3_seizure_detector.py`
+- `05-fusi-and-neuromodulation/N3-closed-loop/N3a_parkinson_beta.py`
+- `05-fusi-and-neuromodulation/N3-closed-loop/N3b_epilepsy_detector.py`
+
+## CadQuery
+- `07-cadquery-helmet/export_v4.py`
+- `07-cadquery-helmet/print_parts_v4.py`
+- `07-cadquery-helmet/sonic_eeg_ablate.py`
+- `07-cadquery-helmet/sonic_eeg_device.py`
+- `07-cadquery-helmet/sonic_eeg_v4.py`
+
+## pytest
+- `04-tumor-therapy-histotripsy/ablate/test_ablate.py`
