@@ -1,4 +1,4 @@
-# SONIC-EEG Code
+# Python Portfolio
 
 | Folder | Tools |
 |---|---|
