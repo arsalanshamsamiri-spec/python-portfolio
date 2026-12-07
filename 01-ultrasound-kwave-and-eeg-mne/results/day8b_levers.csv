@@ -1,0 +1,19 @@
+rule,step,minutes
+brain,"Day 8: Oz, z140 straight",65.37
+brain,+ better electrodes & amp,19.28
+brain,+ tilt 25 deg (z125),7.11
+brain,+ all 61 electrodes,1.18
+brain,+ SSVEP harmonics,0.88
+brain,all electrodes only,11.0
+brain,"4 parallel tests, sqrt(N) ideal",16.34
+brain,"25-spot image, 1 array",22.0
+brain,"25-spot image, 4 coded arrays",6.2
+strict,"Day 8: Oz, z140 straight",436.59
+strict,+ better electrodes & amp,128.79
+strict,+ tilt 25 deg (z125),25.89
+strict,+ all 61 electrodes,4.3
+strict,+ SSVEP harmonics,3.21
+strict,all electrodes only,73.48
+strict,"4 parallel tests, sqrt(N) ideal",109.15
+strict,"25-spot image, 1 array",80.2
+strict,"25-spot image, 4 coded arrays",22.5

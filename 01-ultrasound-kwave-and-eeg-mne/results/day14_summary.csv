@@ -1,0 +1,7 @@
+method,"Oz, straight","Higher, straight","Inion, straight","Oz, tilted","Inion, tilted","Higher, tilted",mean
+Naive (skull ignored),18.4,22.3,23.3,47.5,35.9,37.7,30.9
+Day 13 echo picker,20.7,13.7,12.8,18.8,16.5,9.3,15.3
+Day 14 learned echo map,19.4,31.8,23.1,27.7,35.5,31.2,28.1
+"Layered skull, perfect thickness",30.7,26.7,25.1,48.9,50.4,50.1,38.6
+CT skull model,38.8,42.8,28.9,50.7,52.0,51.5,44.1
+Full truth (oracle),40.0,43.4,29.6,50.8,52.1,51.6,44.6

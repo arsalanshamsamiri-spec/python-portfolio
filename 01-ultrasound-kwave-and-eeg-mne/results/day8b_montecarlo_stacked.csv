@@ -1,0 +1,3 @@
+rule,p5_min,median_min,p95_min,pct_under_1min,pct_under_5min,pct_under_30min
+brain,0.18,1.52,13.93,38.0,80.7,98.9
+strict,0.65,5.52,50.69,10.3,46.9,89.3

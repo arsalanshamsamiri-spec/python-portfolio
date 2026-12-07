@@ -1,0 +1,11 @@
+run,thickness_error_sd_mm,pressure_at_target_pct_of_water,focus_shift_mm,phase_error_vs_oracle_deg
+ernie_f0500kHz_z140_ang00,0.0,30.7,19.45,64.4
+ernie_f0500kHz_z140_ang00,0.25,27.7,31.0,63.9
+ernie_f0500kHz_z140_ang00,0.5,23.9,31.0,68.2
+ernie_f0500kHz_z140_ang00,1.0,15.3,31.0,94.0
+ernie_f0500kHz_z140_ang00,2.0,11.4,25.81,104.1
+ernie_f0500kHz_z155_ang00,0.0,26.7,32.55,67.8
+ernie_f0500kHz_z155_ang00,0.25,29.8,32.55,59.6
+ernie_f0500kHz_z155_ang00,0.5,26.8,30.54,68.3
+ernie_f0500kHz_z155_ang00,1.0,22.7,30.54,83.1
+ernie_f0500kHz_z155_ang00,2.0,20.4,33.28,85.9

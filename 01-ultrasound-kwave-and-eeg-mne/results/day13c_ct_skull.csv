@@ -1,0 +1,7 @@
+run,method,pressure_at_target_pct_of_water,focus_shift_mm,phase_error_vs_oracle_deg
+ernie_f0500kHz_z140_ang00,ct_skull_TR,38.8,0.6,21.6
+ernie_f0500kHz_z155_ang00,ct_skull_TR,42.8,0.0,11.6
+ernie_f0500kHz_z125_ang00,ct_skull_TR,28.9,18.69,19.3
+ernie_f0500kHz_z140_ang25,ct_skull_TR,50.7,0.42,4.0
+ernie_f0500kHz_z155_ang25,ct_skull_TR,51.5,1.2,5.3
+ernie_f0500kHz_z125_ang25,ct_skull_TR,52.0,0.0,6.4

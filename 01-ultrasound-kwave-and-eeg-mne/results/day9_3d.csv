@@ -1,0 +1,4 @@
+run,method,dimension,pressure_at_target_MPa,pct_of_water,focus_miss_mm,focal_length_mm,focal_width_lat_mm,focal_width_up_mm,focal_volume_mm3,brain_max_MPa,soft_tissue_max_MPa,vae_Oz_nV,pressure_over_patch_MPa,vae_Oz_nV_2D_day7
+ernie3d_f0500kHz_z140_ang00,water,3D,0.9805,98.0,2.0,23.5,3.5,3.5,194.4,1.0,1.0,,,
+ernie3d_f0500kHz_z140_ang00,naive,3D,0.098,9.8,8.51,23.5,5.5,4.0,240.9,0.3056,0.4037,,,
+ernie3d_f0500kHz_z140_ang00,time_reversal,3D,0.3579,35.8,0.5,19.5,4.0,3.5,166.9,0.3611,0.4108,0.1305,0.0983,0.1097

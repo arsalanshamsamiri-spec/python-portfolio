@@ -1,0 +1,11 @@
+input,spearman_rho_with_time
+source_nAm,-0.665
+coverage_factor,-0.416
+R_electrode_ohm,0.373
+K_pct_per_MPa,-0.360
+pressure_factor,-0.215
+e_amp_nV,0.110
+phase_noise_dBc,0.009
+adc_bits,-0.006
+carrier_uV,-0.003
+delay_us,0.000

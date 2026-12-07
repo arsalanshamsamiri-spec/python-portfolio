@@ -1,0 +1,6 @@
+term,coherent_reference_nV_per_rtHz,separate_reference_nV_per_rtHz
+thermal,5.852,5.852
+amplifier,2.449,2.449
+adc,0.1059,0.1059
+phase_noise,0.0298,9.487
+TOTAL,6.344,11.41

@@ -1,0 +1,29 @@
+type,symbol_or_id,name,expression_or_value,units,definition,valid_range,fit_quality_or_source
+equation,EQ1,Strength law (exact),"V = k(d, sigma) * A",uV,"Peak scalp voltage is directly proportional to dipole strength. For the default head (d = 20.3 mm, sigma = 0.004 S/m), k = 0.194 so V = 0.194 * A.",all A,"Exact: V/A identical across strengths to within 0.003% (linear physics, superposition)"
+equation,EQ2,Full peak-voltage model (fitted),V = 2.83 * A * sigma^0.407 * exp(-0.0229 * d),uV,"Predicts the peak scalp voltage from source strength, skull conductivity and source depth.",A 10-100 nA*m; d 20-50 mm; sigma 0.002-0.008 S/m,"R^2 = 0.985 (depth+skull part, ln(V/A)); R^2 = 0.998 on all 36 runs; max error 5.9%"
+equation,EQ2-log,Log form of EQ2 (how it was fitted),ln(V) = 1.0404 + 1.000*ln(A) + 0.4072*ln(sigma) - 0.02293*d,ln(uV),"Taking the natural log turns EQ2 into a straight-line equation, fitted by least-squares linear regression on all 36 runs.",same as EQ2,Same fit as EQ2
+equation,EQ3,Blur: electrodes above half-peak (fitted),N_half = -12.1 + 0.261*d - 2.16*ln(sigma),electrodes,"Number of electrodes seeing at least half the peak voltage. Higher = blurrier, harder to localize.",d 20-50 mm; sigma 0.002-0.008 S/m (independent of A),R^2 = 0.94
+equation,EQ4,Blur: weighted spread (fitted),spread = 92.3 + 0.260*d - 3.64*ln(sigma),mm,Voltage-weighted spread of the scalp pattern around the peak electrode. Higher = blurrier.,d 20-50 mm; sigma 0.002-0.008 S/m (independent of A),R^2 = 0.97
+rule_of_thumb,RT1,Depth effect,exp(-0.229) = 0.80 per 10 mm,ratio,"Every 10 mm deeper, peak voltage drops to 80% (20% loss). 20 to 50 mm deep roughly halves it.",d 20-50 mm,From EQ2
+rule_of_thumb,RT2,Skull effect,2^0.407 = 1.33 per doubling of sigma,ratio,Doubling skull conductivity raises peak voltage by 33%; 4x raises it by 76%.,sigma 0.002-0.008 S/m,From EQ2
+rule_of_thumb,RT3,Blur vs depth,+2.6 electrodes per 10 mm deeper,electrodes,Deeper sources spread over more electrodes.,d 20-50 mm,From EQ3
+interaction,INT1,Skull exponent depends on depth,"0.489 (d=20.3), 0.401 (d=35.1), 0.331 (d=49.7)",dimensionless,Shallow sources are more sensitive to skull conductivity than deep ones; EQ2 uses the average (0.407).,A = 20 nA*m runs,Separate power-law fits per depth
+interaction,INT2,Depth decay depends on skull,"0.0193 (sigma=0.002), 0.0228 (0.004), 0.0267 (0.008)",per mm,Voltage falls off faster with depth when the skull is more conductive; EQ2 uses the average (0.0229).,A = 20 nA*m runs,Separate exponential fits per skull value
+variable,V,Peak scalp voltage,output,uV (microvolts),Largest absolute voltage across all 62 electrodes (always at Oz in these runs).,0.76-26.3 uV observed,Simulation output
+variable,A,Dipole strength (moment),"input: 10, 20, 50, 100",nA*m (nanoampere-meters),Current times length of the active brain patch; script setting AMPLITUDE_NAM.,10-100,Script setting
+variable,sigma,Skull conductivity,"input: 0.002, 0.004, 0.008",S/m (siemens per meter),How easily current flows through skull; script setting SKULL_SIGMA. Brain is 0.33 S/m.,0.002-0.008,Script setting
+variable,d,Source depth below brain surface,"20.3, 35.1, 49.7",mm,"Distance from the dipole to the outer edge of the brain sphere (brain radius 86.0 mm minus source distance from centre). Computed from DISTANCE_MM 65, 50, 35.",20-50,Derived
+variable,DISTANCE_MM,Distance behind head centre (script setting),"input: 65, 50, 35",mm,How far the dipole is placed behind the sphere centre (plus 10 mm up). Smaller = deeper.,35-65,Script setting
+variable,N_half,Electrodes above half-peak,output,count,Number of the 62 electrodes whose |voltage| is at least 50% of the peak.,4-15 observed,Simulation output
+variable,spread,Weighted spread,output,mm,"sqrt(sum(w_i * r_i^2)), where w_i = |V_i| / sum|V| and r_i = distance of electrode i from the peak electrode.",114-127 observed,Simulation output
+variable,k,Proportionality constant in EQ1,0.194 (default head),uV per nA*m,Voltage per unit dipole strength; depends on d and sigma.,,From simulation
+coefficient,2.83,Scale constant in EQ2,exp(1.0404) = 2.830,"uV per nA*m (with sigma, d units)","Overall size of the voltage; absorbs head size, electrode positions and the other tissue conductivities.",,Least-squares fit
+coefficient,0.407,Skull exponent in EQ2,0.4072,dimensionless,Sensitivity of voltage to skull conductivity (power law).,,Least-squares fit
+coefficient,0.0229,Depth decay rate in EQ2,0.02293,per mm,Exponential decay rate of voltage with depth.,,Least-squares fit
+fixed_parameter,brain_sigma,Brain conductivity,0.33,S/m,Conductivity of the innermost sphere.,,MNE default
+fixed_parameter,csf_sigma,CSF conductivity,1.0,S/m,Conductivity of the cerebrospinal fluid layer.,,MNE default
+fixed_parameter,scalp_sigma,Scalp conductivity,0.33,S/m,Conductivity of the outer sphere.,,MNE default
+fixed_parameter,radii,Layer radii,"0.90, 0.92, 0.97, 1.00 x 95.6 mm",mm,"Brain 86.0, CSF 88.0, skull 92.7, scalp 95.6 mm (fitted head radius 95.6 mm).",,Script setting + MNE fit
+fixed_parameter,electrodes,EEG montage,"62 electrodes, 10-20/10-10 system",,Standard template positions (colin27_1020).,,MNE template
+note,fit_method,How the fits were made,ordinary least squares,,EQ2 fitted in log space on all 36 runs; EQ3/EQ4 linear regression on d and ln(sigma).,,numpy.linalg.lstsq
+note,limits,Limits,,,Empirical fits valid only inside tested ranges; only 3 levels of d and sigma; 4-sphere head (not real anatomy); single radial dipole.,,

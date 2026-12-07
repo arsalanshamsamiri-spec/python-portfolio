@@ -1,0 +1,6 @@
+scenario,signal_nV,noise_nV_rtHz,duty_cycle,time_s,time_h
+"Day 7 pressure, steady current",0.1097,6.344,1.0,30103.6,8.362
+"Day 7 pressure, 10 Hz wave",0.1097,6.344,1.0,60207.2,16.724
+"MI-limit pressure, 10 Hz wave",0.3717,6.344,1.0,5243.9,1.457
+"MI-limit, 10 Hz, 10% duty cycle",0.3717,6.344,0.1,52439.4,14.567
+"MI-limit, 10 Hz, separate reference",0.3717,11.413,1.0,16968.8,4.714

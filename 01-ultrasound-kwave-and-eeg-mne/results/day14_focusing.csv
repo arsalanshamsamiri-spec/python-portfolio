@@ -1,0 +1,13 @@
+run,estimate_file,method,pressure_at_target_pct_of_water,peak_in_brain_pct_of_water,focus_shift_mm
+ernie_f0500kHz_z140_ang25,truth_only.npz,layered_true_skull_TR,48.9,49.7,0.42
+ernie_f0500kHz_z140_ang00,truth_only.npz,layered_true_skull_TR,30.7,32.9,19.45
+ernie_f0500kHz_z155_ang25,truth_only.npz,layered_true_skull_TR,50.1,50.4,1.2
+ernie_f0500kHz_z155_ang00,truth_only.npz,layered_true_skull_TR,26.7,52.0,32.55
+ernie_f0500kHz_z140_ang00,ernie_estimates.npz,learned_echo_trees_TR,19.4,38.2,32.9
+ernie_f0500kHz_z140_ang25,ernie_estimates.npz,learned_echo_trees_TR,27.7,45.9,3.24
+ernie_f0500kHz_z125_ang25,truth_only.npz,layered_true_skull_TR,50.4,51.1,0.67
+ernie_f0500kHz_z125_ang00,truth_only.npz,layered_true_skull_TR,25.1,41.1,22.21
+ernie_f0500kHz_z155_ang00,ernie_estimates.npz,learned_echo_trees_TR,31.8,38.7,10.44
+ernie_f0500kHz_z155_ang25,ernie_estimates.npz,learned_echo_trees_TR,31.2,45.7,24.11
+ernie_f0500kHz_z125_ang00,ernie_estimates.npz,learned_echo_trees_TR,23.1,52.0,22.21
+ernie_f0500kHz_z125_ang25,ernie_estimates.npz,learned_echo_trees_TR,35.5,50.8,10.31
